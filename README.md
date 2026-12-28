@@ -1,12 +1,18 @@
-- 👋 Hi, I’m @Coder3451
-- 👀 I’m interested in Software engineering
-- 🌱 I’m currently learning Introduction to Programming with Python
-- 💞️ I’m looking to collaborate on any interesting projects
-- 📫 How to reach me Github, LinkedIn, and Twitter
-- 😄 Pronouns: He
-- ⚡ Fun fact: enthusiatic coder
+# Hi, I'm Segni Woldemichael
 
-<!---
-Coder3451/Coder3451 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Software engineer focused on building reliable applications, APIs, data platforms, and developer tools.
+
+## Focus areas
+- Software engineering: full-stack applications, APIs, testing and deployment.
+- Data engineering: SQL, databases, dashboards and pipelines.
+- AI & automation: practical AI-assisted workflows and evaluation.
+
+## Selected projects
+- [VibeTune](https://github.com/Coder3451/Music_Recommender_System): music recommendation web application.
+- [iConnect Backend](https://github.com/Coder3451/iConnect-Backend-repo): Express and MongoDB API.
+- [iConnect Frontend](https://github.com/Coder3451/-iConnect-Frontend-repo): web application interface.
+
+## Tools
+Python · JavaScript · TypeScript · React · Django · Node.js · SQL · PostgreSQL · MongoDB · Git · Linux · Docker
+
+[Connect on LinkedIn](https://www.linkedin.com/in/segni-woldemichael-150ab7400/)
